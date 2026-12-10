@@ -1,5 +1,5 @@
 // M5Cardputer ADV: WPS PIN подключение + информация о Wi-Fi
-// Клавиши: , = назад   / = вперёд   Enter = действие на странице
+// Клавиши: , = назад   / = вперёд   Enter = дейсвие на странице
 #include <M5Cardputer.h>
 #include <WiFi.h>
 #include <WiFiUdp.h>

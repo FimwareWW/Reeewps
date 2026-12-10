@@ -72,7 +72,7 @@ void startWps() {
   strcpy(wpsCfg.factory_info.model_name, "CardputerADV");
   strcpy(wpsCfg.factory_info.device_name, "Cardputer");
   esp_wifi_wps_enable(&wpsCfg);
-  esp_wifi_wps_start(0);
+  esp_wifi_wps_start();
 }
 
 void scanSecurity() {
